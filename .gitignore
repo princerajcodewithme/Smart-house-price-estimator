@@ -1,0 +1,14 @@
+# frontend
+node_modules/
+build/
+
+# python
+__pycache__/
+*.pyc
+
+# system
+.env
+.vscode/
+.DS_Store
+
+ml-model/house_model.pkl
